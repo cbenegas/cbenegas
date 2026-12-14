@@ -39,6 +39,8 @@
 
 ## Proyectos destacados
 
+> **Código fuente:** CalcuGas, BeneGAS y WorkNotes son productos propietarios. El código es privado por razones de confidencialidad y seguridad. Con gusto puedo explicar la arquitectura o recorrer el código en una conversación.
+
 ### CalcuGas — SaaS de instalaciones de gas NAG-200
 
 **CalcuGas** es un SaaS full-stack para el diseño y cálculo de instalaciones de gas natural bajo la norma NAG-200 de Argentina. Un editor visual basado en grafos modela la instalación; el motor calcula el diámetro de cada tramo, valida la caída de presión y genera la documentación reglamentaria y la lista de materiales. Construido íntegramente en Next.js con Prisma y Turso.
@@ -49,7 +51,7 @@
   <a href="https://calcugas.com"><img src="assets/calcugas-hero.gif" width="100%" alt="Demo de CalcuGas: diagrama, cálculo automático NAG-200 y lista de materiales"></a>
 </p>
 
-**En vivo:** [calcugas.com](https://calcugas.com) · [Tutorial de 4 minutos](https://calcugas.com/#tutorial) · [Código](https://github.com/cbenegas/CalcuGas) · [Resumen de 1 minuto](assets/videos/calcugas-presentation.mp4)
+**En vivo:** [calcugas.com](https://calcugas.com) · [Tutorial de 4 minutos](https://calcugas.com/#tutorial) · [Resumen de 1 minuto](assets/videos/calcugas-presentation.mp4)
 
 <table>
   <tr>
@@ -101,8 +103,6 @@
 Sistema RAG construido desde cero para entender cada capa: chunking de documentos, embeddings, búsqueda híbrida en OpenSearch, reranking y generación de respuestas con LLM.
 
 `Python` · `OpenSearch` · `SentenceTransformers` · `OpenAI API`
-
-[Código](https://github.com/cbenegas/rag-learning)
 
 ---
 
